@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated data/artifacts (reproducible via src/generate_data.py etc.)
+data/*.csv
+outputs/reports/*.joblib

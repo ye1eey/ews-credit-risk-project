@@ -1,0 +1,55 @@
+{
+  "logistic_regression_roc_auc": 0.8829,
+  "gradient_boosting_roc_auc": 0.8799,
+  "operating_threshold": 0.1225,
+  "recall_at_threshold": 0.8012,
+  "precision_at_threshold": 0.3727,
+  "f1_at_threshold": 0.5087,
+  "accuracy_at_threshold": 0.7852,
+  "recall_target": 0.8,
+  "n_train": 15000,
+  "n_test": 5000,
+  "base_default_rate_test": 0.1388,
+  "top_10_predictors": [
+    {
+      "feature": "avg_payment_ratio",
+      "importance": 0.5852
+    },
+    {
+      "feature": "early_avg_payment_ratio",
+      "importance": 0.0986
+    },
+    {
+      "feature": "dpd_delta_recent_vs_early",
+      "importance": 0.0897
+    },
+    {
+      "feature": "credit_score",
+      "importance": 0.0277
+    },
+    {
+      "feature": "recent_avg_dpd",
+      "importance": 0.0203
+    },
+    {
+      "feature": "dti_ratio",
+      "importance": 0.0181
+    },
+    {
+      "feature": "loan_to_income",
+      "importance": 0.0145
+    },
+    {
+      "feature": "recent_avg_payment_ratio",
+      "importance": 0.0129
+    },
+    {
+      "feature": "std_payment_ratio",
+      "importance": 0.0123
+    },
+    {
+      "feature": "early_avg_dpd",
+      "importance": 0.0112
+    }
+  ]
+}
